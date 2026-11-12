@@ -1,0 +1,10 @@
+{
+  "description": "Helps motorcycle owners monitor vehicle health, find nearby workshops, browse spare parts, and access maintenance tips and community resources.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
